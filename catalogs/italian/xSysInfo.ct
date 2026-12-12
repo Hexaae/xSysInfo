@@ -1,1086 +1,1502 @@
-## version $VER: xSysInfo.catalog 1.0 (02.05.2026) By David Lo Buglio
+## version $VER: xSysInfo.catalog 1.3 (08.10.2026)
+## codeset 0
 ## language italiano
-## codeset 4
-;
-; Italian translation for xSysInfo
-; Translator: David Lo Buglio
+; xSysInfo Catalog Description
+; $VER: xSysInfo.cd 1.0 (17.12.2024)
+; This file defines all localizable strings for xSysInfo
+; Use FlexCat to generate .catalog files from .ct translations
 ;
 ; Header strings
 ;
 MSG_TAGLINE
 Programma di informazioni di sistema per Amiga
+; An Amiga System Information Program
 ;
 MSG_CONTACT_LABEL
 Contatti:
+; Contact:
 ;
 ; Section headers
 ;
 MSG_SYSTEM_SOFTWARE
-SOFTWARE DI SISTEMA
+SOFTWARE DI SISTEMA INSTALLATO
+; SYSTEM SOFTWARE
 ;
 MSG_INTERNAL_HARDWARE
-HARDWARE
+INFORMAZIONI HARDWARE
+; HARDWARE
 ;
 MSG_SPEED_COMPARISONS
-CONFRONTI DI VELOCITA'
+CONFRONTI VELOCIT√Ä
+; SPEED COMPARISONS
 ;
 MSG_MEMORY_INFO
 INFORMAZIONI SULLA MEMORIA
+; MEMORY INFORMATION
 ;
 MSG_BOARDS_INFO
-INFORMAZIONI SULLE SCHEDE AUTOCONFIG PRESENTI
+INFORMAZIONI SCHEDE AUTOCONFIG PRESENTI
+; AUTOCONFIG BOARDS INFORMATION
 ;
 MSG_DRIVES_INFO
-INFORMAZIONI SULLE UNITA' DISCO
+INFORMAZIONI SULLE UNIT√Ä DISCO
+; DRIVES INFORMATION
 ;
 MSG_SCSI_INFO
 INFORMAZIONI SUI DISPOSITIVI SCSI
+; SCSI DEVICE INFORMATION
 ;
 ; Software type cycle
 ;
 MSG_LIBRARIES
 LIBRERIE
+; LIBRARIES
 ;
 MSG_DEVICES
 DISPOSITIVI
+; DEVICES
 ;
 MSG_RESOURCES
 RISORSE
+; RESOURCES
 ;
 MSG_MMU_ENTRIES
-MMU SCAN
+Scan MMU
+; MMU SCAN
 ;
 ; Scale toggle
 ;
 MSG_EXPAND
 ESPANDI
+; EXPAND
 ;
 MSG_SHRINK
 RIDUCI
+; SHRINK
 ;
 ; Hardware labels
 ;
 MSG_CLOCK
 Orologio
+; Clock
 ;
 MSG_DMA_GFX
 DMA/Gfx
+; DMA/Gfx
 ;
 MSG_MODE
-Modalit‡
+Modalit√†
+; Mode
 ;
 MSG_DISPLAY
-Video
+Visualizzazione
+; Display
 ;
 MSG_CPU_MHZ
 CPU/MHz
+; CPU/MHz
 ;
 MSG_FPU
 FPU
+; FPU
 ;
 MSG_MMU
 MMU
+; MMU
 ;
 MSG_VBR
 VBR
+; VBR
 ;
 MSG_SSP
 SSP
+; SSP
 ;
 MSG_COMMENT
 Commento
+; Comment
 ;
 MSG_HORIZ_KHZ
-kHz oriz
+KHz oriz
+; Horiz kHz
 ;
 MSG_ECLOCK_HZ
 Hz EClock
+; EClock Hz
 ;
 MSG_RAM_CONTROLLER
-Ctrl. RAM
+Rev Ramsey
+; RAM ctrl.
 ;
 MSG_DECODING
-Decodifica
+Rev Gary
+; Decoding
 ;
 MSG_CARD_SLOT
 Slot scheda
+; Card Slot
 ;
 MSG_VERT_HZ
 Hz verti
+; Vert Hz
 ;
 MSG_SUPPLY_HZ
 Hz alimen
+; Supply Hz
 ;
 ; Cache labels
 ;
 MSG_ICACHE
 ICache
+; ICache
 ;
 MSG_DCACHE
 DCache
+; DCache
 ;
 MSG_IBURST
 IBurst
+; IBurst
 ;
 MSG_DBURST
 DBurst
+; DBurst
 ;
 MSG_CBACK
 CBack
+; CBack
 ;
 MSG_SUPER_SCALAR
 SuperS/BranchC/StoreB
+; SuperS/BranchC/StoreB
 ;
 ; Speed comparison labels
 ;
 MSG_DHRYSTONES
 Dhrystones
+; Dhrystones
 ;
 MSG_MIPS
 MIPS
+; MIPS
 ;
 MSG_MFLOPS
 MFLOPS
+; MFLOPS
 ;
 MSG_MEM_SPEED_UNIT
 MB/s
+; MB/s
 ;
 ; Reference system names
 ;
 MSG_REF_A600
 A600  68000  7MHz
+; A600  68000  7MHz
 ;
 MSG_REF_B2000
 B2000 68000  7MHz
+; B2000 68000  7MHz
 ;
 MSG_REF_A1200
 A1200 EC020 14MHz
+; A1200 EC020 14MHz
 ;
 MSG_REF_A2500
 A2500 68020 14MHz
+; A2500 68020 14MHz
 ;
 MSG_REF_A3000
 A3000 68030 25MHz
+; A3000 68030 25MHz
 ;
 MSG_REF_A4000
 A4000 68040 25MHz
+; A4000 68040 25MHz
 ;
 MSG_REF_YOU
-Tuo
+Tu
+; You
 ;
 ; Memory view labels
 ;
 MSG_START_ADDRESS
-Indirizzo iniziale
+INDIRIZZO INIZIALE
+; Start address
 ;
 MSG_END_ADDRESS
-Indirizzo finale
+INDIRIZZO FINALE
+; End address
 ;
 MSG_TOTAL_SIZE
-Dimensione totale
+DIMENSIONE TOTALE
+; Total size
 ;
 MSG_MEMORY_TYPE
-Tipo di memoria
+TIPO DI MEMORIA
+; Memory type
 ;
 MSG_PRIORITY
-Priorita'
+PRIORIT√Ä
+; Priority
 ;
 MSG_LOWER_BOUND
-Limite inferiore
+LIMITE INFERIORE
+; Lower bound
 ;
 MSG_UPPER_BOUND
-Limite superiore
+LIMITE SUPERIORE
+; Upper bound
 ;
 MSG_FIRST_ADDRESS
-Primo indirizzo
+PRIMO INDIRIZZO
+; First address
 ;
 MSG_AMOUNT_FREE
-Spazio libero
+SPAZIO LIBERO
+; Amount free
 ;
 MSG_LARGEST_BLOCK
-Blocco piu' grande
+BLOCCO PI√ô GRANDE
+; Largest block
 ;
 MSG_NUM_CHUNKS
-Numero di blocchi
+NUMERO DI BLOCCHI
+; Number of chunks
 ;
 MSG_NODE_NAME
-Nome del nodo
+NOME DEL NODO
+; Node name
 ;
 MSG_MEMORY_SPEED
-Velocita' memoria
+VELOCIT√Ä MEMORIA
+; Memory speed
 ;
 ; Drives view labels
 ;
 MSG_DISK_ERRORS
-Numero di errori disco
+NUMERO DI ERRORI DISCO
+; Number of disk errors
 ;
 MSG_UNIT_NUMBER
-Numero unita'
+NUMERO UNIT√Ä
+; Unit number
 ;
 MSG_DISK_STATE
-Stato del disco
+STATO DEL DISCO
+; Disk state
 ;
 MSG_TOTAL_BLOCKS
-Numero totale di blocchi
+NUMERO TOTALE DI BLOCCHI
+; Total number of blocks
 ;
 MSG_BLOCKS_USED
-Blocchi utilizzati
+BLOCCHI UTILIZZATI
+; Total blocks used
 ;
 MSG_BYTES_PER_BLOCK
-Byte per blocco
+BYTE PER BLOCCO
+; Block size
 ;
 MSG_DISK_TYPE
-Tipo di disco/unita'
+TIPO DI DISCO/UNIT√Ä
+; Drive/disk type
 ;
 MSG_VOLUME_NAME
-Nome del volume
+NOME DEL VOLUME
+; Volume name
 ;
 MSG_DEVICE_NAME
-Nome del dispositivo
+NOME DEL DISPOSITIVO
+; Device name
 ;
 MSG_SURFACES
-Superfici
+SUPERFICI
+; Surfaces
 ;
 MSG_SECTORS_PER_SIDE
-Settori per lato
+SETTORI PER LATO
+; Sectors per side
 ;
 MSG_RESERVED_BLOCKS
-Blocchi riservati
+BLOCCHI RISERVATI
+; Reserved blocks
 ;
 MSG_LOWEST_CYLINDER
-Cilindro iniziale
+CILINDRO INIZIALE
+; Lowest cylinder
 ;
 MSG_HIGHEST_CYLINDER
-Cilindro finale
+CILINDRO FINALE
+; Highest cylinder
 ;
 MSG_NUM_BUFFERS
-Numero di buffer
+NUMERO DI BUFFER
+; Number of buffers
 ;
 MSG_SPEED
-Velocita' unita'
+VELOCIT√Ä UNIT√Ä
+; Drive speed
 ;
 MSG_DRIVES_NO_DRIVES_FOUND
-Nessuna unit‡ trovata.
+Nessuna unit√† trovata.
+; No drives found.
 ;
 MSG_DASH_PLACEHOLDER
 ---
+; ---
 ;
 MSG_DISK_NO_DISK_INSERTED
 Nessun disco inserito
+; No Disk Inserted
 ;
 ; Boards view labels
 ;
 MSG_BOARD_ADDRESS
 Indirizzo
+; Board Address
 ;
 MSG_BOARD_SIZE
 Dimensioni
+; Board Size
 ;
 MSG_BOARD_TYPE
 Tipo
+; Board Type
 ;
 MSG_PRODUCT
 Nome prodotto
+; Product
 ;
 MSG_MANUFACTURER
 Produttore
+; Manufacturer
 ;
 MSG_SERIAL_NO
 N. di serie
+; Serial No.
 ;
 MSG_BOARDS_NO_BOARDS_FOUND
 Nessuna scheda di espansione trovata
+; No expansion boards found
 ;
 ; Button labels
 ;
 MSG_BTN_QUIT
-ESCI
+FINE
+; QUIT
 ;
 MSG_BTN_MEMORY
 MEMORIA
+; MEMORY
 ;
 MSG_BTN_DRIVES
 DISCHI
+; DRIVES
 ;
 MSG_BTN_BOARDS
 SCHEDE
+; BOARDS
 ;
 MSG_BTN_SPEED
-VELOCITA
+VELOCIT√Ä
+; SPEED
 ;
 MSG_BTN_PRINT
 STAMPA
+; PRINT
 ;
 MSG_BTN_PREV
 PREC
+; PREV
 ;
 MSG_BTN_NEXT
 SUCC
+; NEXT
 ;
 MSG_BTN_EXIT
-ESCI
+Chiudi
+; EXIT
 ;
 MSG_BTN_SCSI
 SCSI
+; SCSI
 ;
 MSG_BTN_OK
 OK
+; OK
 ;
 MSG_BTN_CANCEL
 ANNULLA
+; CANCEL
 ;
 MSG_BTN_ALL
 TUTTI
+; ALL
 ;
 ; Status and values
 ;
 MSG_NA
 N/A
+; N/A
 ;
 MSG_NONE
-Nessuno
+NESSUNO
+; None
 ;
 MSG_UNKNOWN
-Sconosciuto
+NESSUNO
+; Unknown
 ;
 MSG_YES
-SÏ
+S√å
+; Yes
 ;
 MSG_NO
 No
+; No
 ;
 MSG_ON
-On
+S√¨
+; On
 ;
 MSG_OFF
-Off
+No
+; Off
 ;
 MSG_IN_USE
 In uso
+; In use
 ;
 MSG_CLOCK_FOUND
 Orologio trovato
+; Clock found
 ;
 MSG_CLOCK_NOT_FOUND
 Non trovato
+; Not found
 ;
 MSG_DISK_OK
 Disco OK, Lettura/Scrittura
+; Disk OK, Read/Write
 ;
 MSG_DISK_WRITE_PROTECTED
 Disco OK, sola lettura
+; Disk OK, Write Protected
 ;
 MSG_DISK_NO_DISK
 Nessun disco inserito
+; No Disk Present
 ;
 ; Hardware modes
 ;
 MSG_MODE_PAL
 PAL
+; PAL
 ;
 MSG_MODE_NTSC
 NTSC
+; NTSC
 ;
 MSG_SLOT_PCMCIA
 PCMCIA
+; PCMCIA
 ;
 ; Zorro types
 ;
 MSG_ZORRO_II
 Zorro II
+; Zorro II
 ;
 MSG_ZORRO_III
 Zorro III
+; Zorro III
 ;
 ; Memory types
 ;
 MSG_CHIP_RAM
 Chip RAM
+; Chip RAM
 ;
 MSG_FAST_RAM
 Fast RAM
+; Fast RAM
 ;
 MSG_SLOW_RAM
 Slow RAM
+; Slow RAM
 ;
 MSG_ROM
 ROM
+; ROM
 ;
 MSG_24BIT_RAM
 RAM a 24 bit
+; 24-bit RAM
 ;
 MSG_32BIT_RAM
-RAM a 32 bit
+RAM a 24 bit
+; 32-bit RAM
 ;
 MSG_MEM_SPEED_HEADER
-Chip   Fast   ROM
+CHIP   FAST   ROM
+; Chip  Fast  ROM
 ;
 ; SCSI Types
 ;
 MSG_SCSI_TYPE_DISK
-Disco
+DISCO
+; Disk
 ;
 MSG_SCSI_TYPE_TAPE
-Nastro
+NASTRO
+; Tape
 ;
 MSG_SCSI_TYPE_PRINTER
-Stampante
+STAMPANTE
+; Printer
 ;
 MSG_SCSI_TYPE_PROCESSOR
-Processore
+PROCESSORE
+; Processor
 ;
 MSG_SCSI_TYPE_WORM
 WORM
+; WORM
 ;
 MSG_SCSI_TYPE_CDROM
 CD
+; CD
 ;
 MSG_SCSI_TYPE_SCANNER
 Scanner
+; Scanner
 ;
 MSG_SCSI_TYPE_OPTICAL
-Ottico
+OTTICO
+; Optical
 ;
 MSG_SCSI_TYPE_CHANGER
-Cambio
+CAMBIO
+; Changer
 ;
 MSG_SCSI_TYPE_COMM
 Comm
+; Comm
 ;
 ; SCSI Versions
 ;
 MSG_SCSI_VER_1
 SCSI-1
+; SCSI-1
 ;
 MSG_SCSI_VER_2
 SCSI-2
+; SCSI-2
 ;
 MSG_SCSI_VER_3
 SCSI-3
+; SCSI-3
 ;
 ; SCSI View Headers
 ;
 MSG_SCSI_ID
 ID
+; ID
 ;
 MSG_SCSI_TYPE
 Tipo
+; Type
 ;
 MSG_SCSI_MANUF
 Produttore
+; Manuf
 ;
 MSG_SCSI_MODEL
 Modello
+; Model
 ;
 MSG_SCSI_REV
 Rev
+; Rev
 ;
 MSG_SCSI_MAXBLOCKS
 MaxBlocchi
+; MaxBlocks
 ;
 MSG_SCSI_ANSI
 ANSI
+; ANSI
 ;
 MSG_SCSI_REAL
 Reale
+; Real
 ;
 MSG_SCSI_FORMAT
 Formato
+; Format
 ;
 MSG_SCSI_NO_DEVICES
 Nessun dispositivo SCSI trovato
+; No SCSI devices found
 ;
 ; Filesystem types
 ;
 MSG_OFS
 Vecchio (OLD) file system
+; Old File System
 ;
 MSG_FFS
 Fast File System
+; Fast File System
 ;
 MSG_INTL_OFS
 Intl Old File System
+; Intl Old File System
 ;
 MSG_INTL_FFS
 Intl Fast File System
+; Intl Fast File System
 ;
 MSG_DCACHE_OFS
 DC Old File System
+; DC Old File System
 ;
 MSG_DCACHE_FFS
 DC Fast File System
+; DC Fast File System
 ;
 MSG_LNFS_OFS
 LNFS Old File System
+; LNFS Old File System
 ;
 MSG_LNFS_FFS
 LNFS Fast File System
+; LNFS Fast File System
 ;
 MSG_SFS
 Smart File System
+; Smart File System
 ;
 MSG_PFS
 Professional File System
+; Professional File System
 ;
 MSG_UNKNOWN_FS
 File System sconosciuto
+; Unknown File System
 ;
 ; Requester dialogs
 ;
 MSG_ENTER_FILENAME
 Inserisci nome file o INVIO
+; Enter Filename or RETURN
 ;
 MSG_MEASURING_SPEED
-Misurazione della velocit‡
+Misurazione della velocit√†
+; Measuring Speed
 ;
 ; Error messages
 ;
 MSG_ERR_NO_IDENTIFY
 Impossibile aprire identify.library v13+
+; Could not open identify.library v13+
 ;
 MSG_ERR_NO_MEMORY
 Memoria insufficiente
+; Out of memory
 ;
 MSG_ERR_NO_SCREEN
 Impossibile aprire la schermata
+; Could not open screen
 ;
 MSG_ERR_NO_WINDOW
 Impossibile aprire la finestra
+; Could not open window
 ;
 ; Comments based on system speed
 ;
 MSG_COMMENT_WARP11
 WARP 11!
+; WARP 11!
 ;
 MSG_COMMENT_LUDICROUS
-Velocit‡ assurda!
+Velocit√† assurda!
+; Ludicrous speed!
 ;
 MSG_COMMENT_RIDICULOUS
-Velocit‡ ridicola!
+Velocit√† ridicola!
+; Ridiculous speed!
 ;
 MSG_COMMENT_BLAZING
-Velocissimo!
+Incredibilmente veloce!
+; Blazingly fast!
 ;
 MSG_COMMENT_VERY_FAST
 Molto veloce!
+; Very fast!
 ;
 MSG_COMMENT_FAST
 Sistema veloce
+; Fast system
 ;
 MSG_COMMENT_GOOD
-Buona velocit‡
+Buona velocit√†
+; Good speed
 ;
 MSG_COMMENT_CLASSIC
 Amiga classico
+; Classic Amiga
 ;
 MSG_COMMENT_DEFAULT
 Che dire!
+; What can I say!
 ;
 ; Hardware toggle
 ;
 MSG_HARDWARE_STD
 SINTESI
+; OVERVIEW
 ;
 MSG_HARDWARE_CPU
 CPU
+; CPU
 ;
 MSG_HARDWARE_EXT
 CHIPSET
+; CHIPSET
 ;
 MSG_RAMSEY_CTRL
 Controllo Ramsey
+; Ramsey control
 ;
 MSG_SDMAC_REV
 Chip SCSI
+; SCSI chip
 ;
 MSG_RAMSEY_PAGE
-Modo pagina
+Modalit√† pagina
+; Page mode
 ;
 MSG_RAMSEY_BURST
 Burst
+; Burst
 ;
 MSG_RAMSEY_WRAP
 Wrap
+; Wrap
 ;
 MSG_RAMSEY_SIZE
-Dim. RAM
+Dimensione RAM
+; RAM size
 ;
 MSG_RAMSEY_SKIP
 Salta
+; Skip
 ;
 MSG_RAMSEY_REFRESH
 Aggiorna
+; Refresh
 ;
 MSG_1M
-Chip 1Mx4
+1Mx4 chips
+; 1Mx4 chips
 ;
 MSG_256K
-Chip 256Kx4
+256Kx4 chips
+; 256Kx4 chips
 ;
 MSG_GARY_A1000
 A1000
+; A1000
 ;
 MSG_GARY_A500
 Gary
+; Gary
 ;
 MSG_GAYLE
 Gayle
+; Gayle
 ;
 MSG_FAT_GARY
 Fat Gary
+; Fat Gary
 ;
 MSG_GARY_UNKNOWN
-Sconosciuto
+SCONOSCIUTO
+; Unknown
 ;
+; ID 193 is retired; preserve IDs used by existing catalogs.
 MSG_NV_RAM
 NV-RAM (BattMem):
+; NV-RAM (BattMem):
 ;
 MSG_AMNESIA
 Amnesia
+; Amnesia
 ;
 MSG_SHARED_AMNESIA
 Amnesia condivisa
+; Shared amn.
 ;
 MSG_TIMEOUT
 Timeout
+; Timeout
 ;
 MSG_SCAN_LUN
 Scansione LUN
+; Scan LUNs
 ;
 MSG_SYNC_TRANS
 Sync
+; Sync
 ;
 MSG_FAST_SYNC
 Fast sync
+; Fast sync
 ;
 MSG_QUEUING
 Accodamento
+; Queuing
 ;
 MSG_SCSI_HOST_ID
 SCSI ID
+; SCSI ID
 ;
 MSG_LONG
-Lungo
+Long
+; Long
 ;
 MSG_SHORT
-Breve
+Short
+; Short
 ;
 MSG_NCR_53C710
 NCR 53C710
+; NCR 53C710
 ;
 MSG_SDMAC
 Super DMAC
+; Super DMAC
 ;
 MSG_MSM6242B
-OKI MSM6242B
+SDMAC
+; OKI MSM6242B
 ;
 MSG_RP5C01A
 RICOH RP5C01A
+; RICOH RP5C01A
 ;
 MSG_MK48T02
 ST MK48T02
+; ST MK48T02
 ;
 MSG_SOUND_SYSTEM
 Audio
+; Sound
 ;
 MSG_PAULA_UNKNOWN
 Paula sconosciuta
+; Unknown Paula
 ;
 MSG_PAULA_ORIG
 Paula 8364
+; Paula 8364
 ;
 MSG_PAULA_SAGA
 SAGA Arne
+; SAGA Arne
 ;
 MSG_DENISE_OCS
 Denise 8362 (OCS)
+; Denise 8362 (OCS)
 ;
 MSG_DENISE_ECS
 Denise 8373 (ECS)
+; Denise 8373 (ECS)
 ;
 MSG_DENISE_LISA
 Lisa 4203
+; Lisa 4203
 ;
 MSG_DENISE_SAGA
 SAGA
+; SAGA
 ;
 MSG_DENISE_UNKNOWN
 Denise sconosciuta
+; Unknown Denise
 ;
 MSG_AGNUS_ALICE_PAL
-Alice 8374
+Denise sconosciuta
+; Alice 8374
 ;
 MSG_AGNUS_ALICE_NTSC
 Alice 8374
+; Alice 8374
 ;
 MSG_AGNUS_ECS_2MB_PAL
 Agnus 8375/72B (ECS)
+; Agnus 8375/72B (ECS)
 ;
 MSG_AGNUS_ECS_2MB_NTSC
 Agnus 8375/72B (ECS)
+; Agnus 8375/72B (ECS)
 ;
 MSG_AGNUS_ECS_B_PAL
 Agnus 8372B/75 (ECS)
+; Agnus 8372B/75 (ECS)
 ;
 MSG_AGNUS_ECS_B_NTSC
 Agnus 8372B/75 (ECS)
+; Agnus 8372B/75 (ECS)
 ;
 MSG_AGNUS_ECS_PAL
 FatAgnus 8372 (ECS)
+; FatAgnus 8372 (ECS)
 ;
 MSG_AGNUS_ECS_NTSC
 FatAgnus 8372 (ECS)
+; FatAgnus 8372 (ECS)
 ;
 MSG_AGNUS_OCS_FAT_PAL
 FatAgnus 8371 (OCS)
+; FatAgnus 8371 (OCS)
 ;
 MSG_AGNUS_OCS_FAT_NTSC
 FatAgnus 8370 (OCS)
+; FatAgnus 8370 (OCS)
 ;
 MSG_AGNUS_OCS_PAL
 Agnus 8367 (OCS)
+; Agnus 8367 (OCS)
 ;
 MSG_AGNUS_OCS_NTSC
 Agnus 8361 (OCS)
+; Agnus 8361 (OCS)
 ;
 MSG_AGNUS_SAGA
 Agnus SAGA
+; Agnus SAGA
 ;
 MSG_AGNUS_UNKNOWN
 Agnus sconosciuto
+; Unknown Agnus
 ;
 MSG_UNCERTAIN
 incerto
+; uncertain
 ;
 MSG_MMU_SIZE
 Dimensione pagina MMU
+; MMU page size
 ;
 MSG_MMU_ADDRESS_HINT
 Indirizzi in esadecimale!
+; Addresses in hex!
 ;
 MSG_MMU_FLAGS1_HINT
 WP=Prot.Scrit U=Usato M=Modificato G=Globale
+; WP=Write Prot. U=Used M=Modified G=Global
 ;
 MSG_MMU_FLAGS2_HINT
 TT=Translated UPx=User-pageX CI=CacheInhibit
+; TT=Translated UPx=User-pageX CI=CacheInhibit
 ;
 MSG_MMU_FLAGS3_HINT
 IM=Impreciso NS=non-seriale CB=CopyBack
+; IM=Imprecise NS=non-serial CB=CopyBack
 ;
 MSG_MMU_FLAGS4_HINT
-SO=Supervisore BL=Vuoto SH=Condiv. INV=Invalido
+SO=Supervisore BL=Vuoto SH=Condiviso INV=Invalido
+; SO=Supervisor BL=Blank SH=Shared INV=Invalid
 ;
 MSG_MMU_FLAGS5_HINT
 SNG=Pagina Singola RP=Riparabile IO=SpazioIO
+; SNG=Single Page RP=Repairable IO=IOspace
 ;
 MSG_MMU_FLAGS6_HINT
 Ux=UserX SW=Scambiato MAP=Rimappato BN=Bundled
+; Ux=UserX SW=Swapped MAP=Remapped BN=Bundled
 ;
 MSG_MMU_FLAGS7_HINT
 IND=Indiretto +=altri flag
+; IND=Indirect +=more flags
+;
+; A1000 86-pin edge connector (predates Zorro II)
 ;
 MSG_SLOT_ZORRO
 Zorro
+; Zorro
 ;
 MSG_SOFTWARE_OVERVIEW
 SINTESI
+; OVERVIEW
 ;
 MSG_OPERATING_SYSTEM
 OS
+; OS
 ;
 MSG_ACTIVE_ROM
 ROM attiva
+; Active ROM
 ;
 MSG_WORKBENCH
 Workbench
+; Workbench
 ;
 MSG_SETPATCH
 SetPatch
+; SetPatch
 ;
 MSG_GRAPHICS_SYSTEM
 Grafica
+; Graphics
 ;
 MSG_NATIVE_GRAPHICS
 AmigaOS (nativo)
+; AmigaOS (native)
 ;
 ; Boards display cycle (button labels, max 10 characters)
 ;
 MSG_BOARD_NAMES
 NOMI
+; NAMES
 ;
 MSG_BOARD_DECIMAL
 DEC
+; DEC
 ;
 MSG_BOARD_HEX
 HEX
+; HEX
 ;
 MSG_UNKNOWN_OS
 OS sconosciuto
+; Unknown OS
 ;
 MSG_BUS_MHZ
 Bus MHz
+; Bus MHz
 ;
 ;
 ; Hardware clock page
 ;
 MSG_HARDWARE_CLOCK
 OROLOGIO
+; CLOCK
 ;
 MSG_RTC_DATE
-Data RTC
+RTC date
+; RTC date
 ;
 MSG_RTC_TIME
-Ora RTC
+RTC time
+; RTC time
 ;
 MSG_NCR_53C770
 NCR 53C770
+; NCR 53C770
 ;
 ; Cache toggle button labels
 ;
 MSG_BTN_ON
-ON
+S√å
+; ON
 ;
 MSG_BTN_OFF
-OFF
+NO
+; OFF
 ;
 ; Ramsey RAM geometry
 MSG_1MX1
-Chip 1Mx1
+1Mx1 chips
+; 1Mx1 chips
 ;
 ; DMA and SCSI controller details
 MSG_DMA_CHIP
-Chip DMA
+DMA chip
+; DMA chip
 ;
 MSG_DMA_VERSION
 Firmware
+; Firmware
 ;
 MSG_RESDMAC
 ReSDMAC
+; ReSDMAC
 ;
 MSG_WD33C93_FAMILY
-Famiglia WD33C93
+WD33C93 family
+; WD33C93 family
 ;
 ; Optional WD SCSI check
 MSG_WD33C93
 WD33C93
+; WD33C93
 ;
 MSG_WD33C93A
 WD33C93A
+; WD33C93A
 ;
 MSG_WD33C93B
 WD33C93B
+; WD33C93B
 ;
 MSG_WD_MICROCODE
-Microcodice
+Microcode
+; Microcode
 ;
 MSG_WD_CLOCK
-Clock SCSI
+SCSI clock
+; SCSI clock
 ;
 MSG_WD_MODE
-Modo I/O
+I/O mode
+; I/O mode
 ;
 MSG_WD_SYNC_OFFSET
 Sync / offset
+; Sync / offset
 ;
 MSG_WD_POLLED
-Polling
+Polled
+; Polled
 ;
 MSG_WD_BUS
-Bus WD
+WD bus
+; WD bus
 ;
 MSG_WD_ASYNC
-Asincrono
+Async
+; Async
 ;
 MSG_WD_BUSY
-Controller SCSI occupato; controllo saltato.
+SCSI controller occupato; controllo saltato.
+; SCSI controller busy; check skipped.
 ;
 MSG_WD_UNAVAILABLE
-Controllo WD non disponibile per questa configurazione.
+Controllo WD non disponibile su questa configurazione.
+; WD check unavailable for this configuration.
 ;
 MSG_WD_CLOCK_FAILED
-Impossibile misurare il clock WD.
+Orologio WD impossibile da misurare.
+; WD clock could not be measured.
 ;
 MSG_WD_RESTORE_FAILED
-Ripristino WD fallito. Riavviare prima di usare dischi.
+Ripristino WD fallito. Riavviare per accedere al disco.
+; WD restore failed. Reboot before disk access.
 ;
 MSG_WD_FAILED
 Controllo WD fallito; controller ripristinato.
+; WD check failed; controller restored.
 ;
 ; NCR SCSI configuration snapshot
 MSG_DMA_INTEGRATED
 Integrato
+; Integrated
 ;
 MSG_NCR_DMA_BURST
-Raffica DMA
+DMA burst
+; DMA burst
 ;
 MSG_NCR_TRANSFERS
 %u trasferimenti
+; %u transfers
 ;
 MSG_NCR_WIDTH
-Larg. dati
+Largh. dati
+; Data width
 ;
 MSG_NCR_PARITY
-Ctrl. parit‡
+Contr. parit√†
+; Parity check
 ;
 MSG_NCR_DOUBLER
-Raddoppio clk
+Doppia clock
+; Clock doubler
 ;
 ;
 ; Additional hardware details
 MSG_CHIP_ID
-ID chip
+Chip ID
+; Chip ID
 ;
 MSG_PCMCIA_CARD
-Scheda PCMCIA
+PCMCIA card
+; PCMCIA card
 ;
 MSG_PCMCIA_SLOT
-Slot PCMCIA
+PCMCIA slot
+; PCMCIA slot
 ;
 MSG_PCMCIA_ACCESS
-Tempo accesso
+Tempo di accesso
+; Access time
 ;
 MSG_AKIKO_C2P
 C2P (OS)
+; C2P (OS)
 ;
 MSG_PPC_REVISION
-Revisione PPC
+Rev. PPC
+; PPC revision
 ;
 MSG_PPC_BUS
-Bus PPC MHz
+PPC bus MHz
+; PPC bus MHz
 ;
 MSG_PPC_RUNTIME
-Sistema PPC
+PPC runtime
+; PPC runtime
 ;
 MSG_HARDWARE_SCSI
 SCSI
+; SCSI
 ;
 ; General titles, actions and list headings
 MSG_SOFTWARE_TITLE
 Software
+; Software
 ;
 MSG_HARDWARE_TITLE
 Hardware
+; Hardware
 ;
 MSG_CHIPSET_TITLE
 Chipset
+; Chipset
 ;
 MSG_SPEED_TITLE
-Velocit‡
+Speed
+; Speed
 ;
 MSG_MEMORY_TITLE
-Memoria
+Memory
+; Memory
 ;
 MSG_DRIVES_TITLE
-Unit‡
+Drives
+; Drives
 ;
 MSG_BOARDS_TITLE
-Schede
+Boards
+; Boards
 ;
 MSG_PROJECT_MENU
-Progetto
+Project
+; Project
 ;
 MSG_ABOUT
 Informazioni...
+; About...
 ;
 MSG_ABOUT_MUI
-Informazioni su MUI...
+Informazioni MUI...
+; About MUI...
 ;
 MSG_RUN_BENCHMARKS
-Avvia benchmark
+Esegui benchmark
+; Run benchmarks
 ;
 MSG_SAVE_REPORT
-Salva rapporto...
+Salva report...
+; Save report...
 ;
 MSG_QUIT
-Esci
+Fine
+; Quit
 ;
 MSG_SETTINGS_MENU
 Impostazioni
+; Settings
 ;
 MSG_MUI_SETTINGS
 MUI...
+; MUI...
 ;
 MSG_MEASURE_SPEED
-Misura velocit‡
+Misura velocit√†
+; Measure speed
 ;
 MSG_SCSI_DEVICES
-Dispositivi SCSI...
+Device SCSI...
+; SCSI devices...
 ;
 MSG_CLOSE
 Chiudi
+; Close
 ;
 MSG_RESULTS_TITLE
 Risultati
+; Results
 ;
 MSG_NAME
 Nome
+; Name
 ;
 MSG_LOCATION
 Posizione
+; Location
 ;
 MSG_ADDRESS
 Indirizzo
+; Address
 ;
 MSG_VERSION
 Versione
+; Version
 ;
 MSG_SIZE
-Dimensione
+Dim.
+; Size
 ;
 MSG_DRIVE
-Unit‡
+Drive
+; Drive
 ;
 MSG_VOLUME
 Volume
+; Volume
 ;
 MSG_REPORT_SAVED
-Rapporto salvato in %s
+Report salvato in %s
+; Report saved to %s
 ;
 MSG_REPORT_SAVE_FAILED
-Impossibile salvare il rapporto
+Impossibile salvare il report
+; Could not save report
 ;
 MSG_FONT_INVALID
-Valore FONT non valido. Usare FONT=nome.dimensione.
+Impostazioni CARATTERE non valide. Usa FONT=nome.dim.
+; Invalid FONT setting. Use FONT=name.size.
 ;
 MSG_FONT_UNAVAILABLE
 Impossibile aprire il carattere richiesto.
+; Could not open the requested font.
 ;
 MSG_FONT_TOO_LARGE
-Il carattere supera il limite di 8 x 8 pixel.
+Il carattere supera il limite in pixel 8 x 8.
+; Font exceeds the 8 x 8 pixel limit.
 ;
 MSG_FONT_FALLBACK
-Viene usato topaz.8.
+Utilizzo topaz.8.
+; Using topaz.8.
+;
+MSG_BOARD_DETAILS
+Dettagli
+; Details
+;
+MSG_BOARD_DETAILS_TITLE
+Dettagli schede di espansione
+; Expansion board details
+;
+MSG_BOARD_BACK
+Indietro
+; Back
+;
+MSG_BOARD_PCI_CLASS
+Classe PCI
+; PCI class
+;
+MSG_BOARD_SYSTEM_MEMORY
+Memoria di sistema
+; System memory
+;
+MSG_BOARD_MEMORY_SPACE
+Spazio I/O memoria
+; Memory / I/O space
+;
+MSG_BOARD_ROM_VALID
+Vettore ROM valido
+; ROM vector valid
+;
+MSG_BOARD_ROM_VECTOR
+Offset vettore ROM
+; ROM vector offset
+;
+MSG_BOARD_CHAINED
+Prossima scheda correlata
+; Next board related
+;
+MSG_BOARD_SHUTUP
+Pu√≤ spegnersi
+; Can shut up
+;
+MSG_BOARD_ZORRO_III
+Zorro III flag
+; Zorro III flag
+;
+MSG_BOARD_EXTENDED
+Dim. estesa (Z3)
+; Extended size (Z3)
+;
+MSG_BOARD_SUBSIZE
+Dim. logica (Z3)
+; Logical size (Z3)
+;
+MSG_BOARD_SIZE_MATCHES
+Combacia dim. fisiche
+; Matches physical size
+;
+MSG_BOARD_AUTO_SIZE
+Dim. automatica
+; Automatic size
+;
+MSG_BOARD_RESERVED
+Riservato
+; Reserved
+;
+MSG_BOARD_MEMORY_DEVICE
+Disp. di memoria
+; Memory device
+;
+MSG_BOARD_IO_DEVICE
+Disp. I/O
+; I/O device
+;
+MSG_BOARD_8MB_SPACE
+Spazio espansione 8 MB
+; 8 MB expansion space
+;
+MSG_BOARD_ANY_SPACE
+Spazio di qualsiasi indirizzo
+; Any address space
 ;
 MSG_ECLOCK
 EClock
+; EClock
 ;
-MSG_REPORT_OPEN
-Rapporto...
+MSG_REPORT
+Report...
+; Report...
 ;
-MSG_REPORT_TITLE
-Rapporto di sistema
+MSG_REPORT_SYSTEM
+Report di sistema
+; System report
 ;
-MSG_REPORT_WHICH
+MSG_REPORT_WHICHAMIGA
 WhichAmiga
+; WhichAmiga
 ;
 MSG_REPORT_BRIEF
 Breve
+; Brief
 ;
 MSG_REPORT_FULL
 Completo
+; Full
 ;
-MSG_REPORT_SAVE_AS
+MSG_REPORT_SAVEAS
 Salva come...
+; Save as...
 ;
 MSG_REPORT_FAILED
-Impossibile creare l'anteprima del rapporto
+Impossibile creare anteprima report
+; Could not create report preview
 ;
 MSG_BTN_REPORT
 REPORT
+; REPORT
 ;
-MSG_NETWORK
-Rete
-;
-MSG_NOT_RUNNING
-non attivo
-;
+
